@@ -1,6 +1,6 @@
 image:
   repository: 564702092441.dkr.ecr.eu-north-1.amazonaws.com/lesson-8-9-django
-  tag: "4-8af1362"
+  tag: "5-8af1362"
   pullPolicy: IfNotPresent
 
 service:
